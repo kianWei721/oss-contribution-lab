@@ -24,6 +24,16 @@
 - [ ] Project-required checks pass.
 - [ ] Risk-specific tests completed or explicitly documented as not applicable.
 
+## Documentation-Only Changes
+
+When a patch changes documentation without changing executable behavior, adapt the validation checklist to the claim rather than reporting unrun tests as passing:
+
+- Verify referenced paths, commands, options, and examples against the current repository or authoritative upstream documentation.
+- Check Markdown rendering, internal links, and terminology consistency where applicable.
+- Record which checks were performed, and mark runtime or regression tests as not applicable only when no executable behavior changed.
+- If a command or example cannot be verified, identify it as unverified instead of asserting that it works.
+- Keep existing branch protection, review, and CI requirements in force.
+
 ## PR Narrative
 
 A strong PR description should answer:
